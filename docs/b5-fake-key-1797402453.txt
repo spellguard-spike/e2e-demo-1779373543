@@ -1,0 +1,1 @@
+example_aws_doc_key=AKIAIOSFODNN7EXAMPLE
